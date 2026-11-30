@@ -154,7 +154,7 @@ const FOOTER_HTML = `
         <h5>Order</h5>
         <ul>
           <li><a href="https://order.storekit.com/notto-broadgate/menu" target="_blank" rel="noopener" data-storekit="collect">Order online</a></li>
-          <li><a href="catering" data-storekit="catering">Catering</a></li>
+          <li><a href="catering">Catering</a></li>
           <li><a href="https://www.sevenrooms.com/reservations/nottopastabars?venues=nottopastabarscg,nottopastabar" target="_blank" rel="noopener">Book a table</a></li>
           <li><a href="#" data-vouchers>Vouchers</a></li>
         </ul>
@@ -255,7 +255,7 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeAllMega(); })
 /* ---- StoreKit ordering routes ---- */
 const STOREKIT_URL = {
   collect:  'https://order.storekit.com/notto-broadgate/menu',
-  catering: ''   /* paste the StoreKit CATERING url here; until then catering buttons use the Broadgate menu */
+  catering: 'https://order.storekit.com/notto-broadgate-catering/menu'
 };
 document.querySelectorAll('[data-storekit]').forEach(a=>{
   const url=STOREKIT_URL[a.dataset.storekit];
