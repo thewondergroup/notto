@@ -506,6 +506,59 @@ const CATERING_PACK_URL = 'media/NOTTO-Events-and-Catering.pdf';
   }catch(e){}
 })();
 
+/* ---- Events & catering pack: ask for contact details before the download ----
+   Links marked data-pack-gate open this form. It goes through the same enquiry
+   endpoint as the catering form (form_type "catering", enquiry_type "Pack download"),
+   so every download is recorded in the Sheet and emailed to the team.
+   Once someone has filled it in, later clicks go straight to the PDF. */
+const PACK_GATES=document.querySelectorAll('[data-pack-gate]');
+if(PACK_GATES.length && !document.getElementById('pack-modal')){
+  document.body.insertAdjacentHTML('beforeend',`
+<div class="modal" id="pack-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pack-modal-title">
+  <div class="modal-backdrop" data-pack-close></div>
+  <div class="modal-panel modal-panel--pack">
+    <button class="modal-close" type="button" aria-label="Close" data-pack-close>&times;</button>
+    <p class="lab">Events &amp; catering pack</p>
+    <h2 id="pack-modal-title">Get the <em>pack</em>.</h2>
+    <form class="enquiry" data-enquiry="catering" novalidate>
+      <input type="hidden" name="enquiry_type" value="Pack download">
+      <input type="hidden" name="message" value="Downloaded the events &amp; catering pack">
+      <div class="enq-grid">
+        <label class="enq-field"><span class="enq-label">Your name<span class="enq-req" aria-hidden="true">*</span></span><input name="name" type="text" required autocomplete="name"></label>
+        <label class="enq-field"><span class="enq-label">Email<span class="enq-req" aria-hidden="true">*</span></span><input name="email" type="email" required autocomplete="email"></label>
+        <label class="enq-field"><span class="enq-label">Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label class="enq-field"><span class="enq-label">Company</span><input name="company" type="text" autocomplete="organization"></label>
+        <label class="enq-field enq-field--full"><span class="enq-label">What are you planning?</span><select name="occasion"><option value="">Choose one</option><option>Catering delivered</option><option>A group or event in one of our restaurants</option><option>A bespoke event or wedding (50+)</option><option>Just looking for now</option></select></label>
+      </div>
+      <label class="enq-hp" aria-hidden="true">Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+      <label class="enq-check"><input type="checkbox" name="marketing" value="yes"> Send me NOTTO news and offers too</label>
+      <button class="btn" type="submit">Get the pack</button>
+      <p class="enq-msg" role="status" aria-live="polite"></p>
+      <p class="enq-legal">We&rsquo;ll only use your details to follow up on your enquiry. See our <a href="privacy">privacy policy</a>.</p>
+    </form>
+    <div class="enq-done" hidden tabindex="-1">
+      <h3>Thanks. Here&rsquo;s your pack.</h3>
+      <p>Everything we can do, at ours or at yours. We&rsquo;ll be in touch if you&rsquo;d like help planning.</p>
+      <p class="enq-done-cta"><a class="btn" href="${CATERING_PACK_URL}" data-pack download target="_blank" rel="noopener">Download the pack</a></p>
+    </div>
+  </div>
+</div>`);
+  const pm=document.getElementById('pack-modal');
+  const hasPack=()=>{ try{ return localStorage.getItem('notto-pack')==='1'; }catch(e){ return false; } };
+  const closePack=()=>{ pm.hidden=true; document.body.style.overflow=''; };
+  const openPack=e=>{
+    if(hasPack()) return; /* already given details: the link goes straight to the PDF */
+    e.preventDefault(); pm.hidden=false; document.body.style.overflow='hidden';
+    const f=pm.querySelector('input[name="name"]'); if(f) setTimeout(()=>f.focus(),50);
+  };
+  PACK_GATES.forEach(a=>{ a.href=CATERING_PACK_URL; a.target='_blank'; a.rel='noopener'; a.addEventListener('click',openPack); });
+  pm.querySelectorAll('[data-pack-close]').forEach(el=>el.addEventListener('click',closePack));
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape' && !pm.hidden) closePack(); });
+  /* mark as done once the form has gone through (the shared handler reveals .enq-done) */
+  new MutationObserver(()=>{ if(!pm.querySelector('.enq-done').hidden){ try{ localStorage.setItem('notto-pack','1'); }catch(e){} } })
+    .observe(pm.querySelector('.enq-done'),{attributes:true,attributeFilter:['hidden']});
+}
+
 const enquiryForms=document.querySelectorAll('form[data-enquiry]');
 if(enquiryForms.length){
   if(RECAPTCHA_SITE_KEY){

@@ -1113,3 +1113,5 @@ footer a:hover{color:var(--orange)}
 .oc-note strong{font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:var(--green);margin-right:6px}
 .oc-note a{color:var(--orange);font-weight:600}
 @media(max-width:760px){.order-choice{padding:56px 0}.oc-grid{grid-template-columns:1fr}.oc-card{padding:28px 24px}}
+.modal-panel--pack{max-width:640px}
+.modal-panel--pack .enq-grid{margin-bottom:12px}
