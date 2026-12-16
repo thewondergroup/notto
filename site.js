@@ -106,7 +106,7 @@ const LOYALTY_BANNER = `
     </div>
     <div class="lb-form">
       <a class="btn btn--white" href="#" data-leat="join">Join NOTTO Perks</a>
-      <a class="btn btn--white" href="#" data-vouchers>Gift a Feast</a>
+      <a class="btn btn--white" href="https://vouchers.nottopasta.com/" target="_blank" rel="noopener" data-vouchers>Gift a Feast</a>
       <small>Free to join. Takes a minute.</small>
       <small class="signin-line" data-signin-wrap hidden>Already a member? <a href="#" data-signin>Sign in</a></small>
     </div>
@@ -156,7 +156,7 @@ const FOOTER_HTML = `
           <li><a href="https://order.storekit.com/notto-broadgate/menu" target="_blank" rel="noopener" data-storekit="collect">Order online</a></li>
           <li><a href="catering">Catering</a></li>
           <li><a href="https://www.sevenrooms.com/reservations/nottopastabars?venues=nottopastabarscg,nottopastabar" target="_blank" rel="noopener">Book a table</a></li>
-          <li><a href="#" data-vouchers>Vouchers</a></li>
+          <li><a href="https://vouchers.nottopasta.com/" target="_blank" rel="noopener" data-vouchers>Vouchers</a></li>
         </ul>
       </div>
       <div>
@@ -494,7 +494,7 @@ document.querySelectorAll('form[data-mailchimp]').forEach((form,i)=>{
    ===================================================================== */
 const ENQUIRY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbw6I_fFteqfYYj3BPndlJa0XjX9kpfR7sMIKMSSNkNTbNbMAa7Cw1S1wpiHIgFZLUuH9w/exec';
 const RECAPTCHA_SITE_KEY = '';
-const CATERING_PACK_URL = 'media/notto-catering-pack.pdf';
+const CATERING_PACK_URL = 'media/NOTTO-Events-and-Catering.pdf';
 
 /* remember where a visitor came from, so every lead carries its ad source */
 (function(){
