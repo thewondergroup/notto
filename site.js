@@ -563,6 +563,16 @@ document.querySelectorAll('.pack-band').forEach(b=>{
   const f=b.querySelector('form'), d=b.querySelector('.pack-done'); if(!f||!d) return;
   let had=false; try{ had=localStorage.getItem('notto-pack')==='1'; }catch(e){}
   if(had){ f.hidden=true; d.hidden=false; }
+  /* one box takes an email or a phone number. The enquiry script needs an email,
+     so a phone-only entry is sent with a stand-in address and the number in "phone". */
+  const box=f.querySelector('input[name="contact"]'), msg=f.querySelector('.enq-msg');
+  if(box) f.addEventListener('submit',e=>{
+    const v=box.value.trim(), digits=v.replace(/\D/g,'');
+    const isEmail=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v), isPhone=/^[+()\d\s.-]+$/.test(v) && digits.length>=9 && digits.length<=15;
+    if(!isEmail && !isPhone){ e.preventDefault(); e.stopImmediatePropagation(); msg.textContent='Please enter an email address or a phone number.'; f.classList.add('is-error'); box.focus(); return; }
+    f.elements.email.value=isEmail ? v : 'phone-only@nottopasta.com';
+    f.elements.phone.value=isPhone ? v : '';
+  });
   new MutationObserver(()=>{ if(!d.hidden){ try{ localStorage.setItem('notto-pack','1'); }catch(e){} } })
     .observe(d,{attributes:true,attributeFilter:['hidden']});
 });
