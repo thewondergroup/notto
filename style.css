@@ -1115,3 +1115,72 @@ footer a:hover{color:var(--orange)}
 @media(max-width:760px){.order-choice{padding:56px 0}.oc-grid{grid-template-columns:1fr}.oc-card{padding:28px 24px}}
 .modal-panel--pack{max-width:640px}
 .modal-panel--pack .enq-grid{margin-bottom:12px}
+
+/* ---- Dec 2026: events & catering page refresh ---- */
+.pack-line{margin-top:14px;font-size:14px;opacity:.9;max-width:44ch}
+.pack-float{position:fixed;right:20px;bottom:20px;z-index:900;display:flex;flex-direction:column;gap:2px;padding:14px 20px;background:var(--orange);color:#fff;border-radius:2px;box-shadow:0 12px 30px rgba(0,0,0,.25);text-decoration:none;transform:translateY(140%);opacity:0;transition:transform .3s ease,opacity .3s ease}
+.pack-float.is-on{transform:none;opacity:1}
+.pack-float:hover{background:var(--green)}
+.pack-float-lab{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:17px;letter-spacing:.02em}
+.pack-float-sub{font-size:12px;opacity:.9}
+@media(max-width:600px){.pack-float{left:12px;right:12px;bottom:12px;align-items:center}}
+.pack-modal-intro{margin:-8px 0 18px;color:var(--green-mid);font-size:15px;max-width:42ch}
+.ways{padding:80px 0}
+.ways-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.way{background:var(--off);padding:28px 26px;display:flex;flex-direction:column;gap:10px}
+.way h3{font-size:clamp(24px,2.4vw,30px);text-transform:uppercase;margin:0}
+.way p{margin:0;color:var(--green-mid);flex:1}
+.way .way-size{flex:0;color:var(--orange);font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:13px;font-weight:700}
+.way .btn{align-self:flex-start;margin-top:8px}
+.ways-note{margin-top:22px;font-size:15px;color:var(--green-mid)}
+.ways-note a{color:var(--orange)}
+@media(max-width:900px){.ways-grid{grid-template-columns:1fr}}
+.photo-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.photo-strip img{width:100%;height:280px;object-fit:cover;display:block}
+@media(max-width:700px){.photo-strip{grid-template-columns:1fr 1fr}.photo-strip img{height:180px}}
+.gtk{padding:48px 0;background:var(--off)}
+.gtk-head{font-family:var(--display);text-transform:uppercase;color:var(--orange);font-size:22px;margin:0 0 14px}
+.gtk-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0;padding:0}
+.gtk-list li{border-top:2px solid var(--green-lo);padding-top:10px;font-size:15px;color:var(--green)}
+.gtk-extra{margin-top:20px;font-size:14px;color:var(--green-mid)}
+@media(max-width:900px){.gtk-list{grid-template-columns:1fr}}
+.bespoke{margin-top:56px;padding:32px;background:var(--off);display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
+.bespoke h3{font-size:clamp(24px,2.6vw,32px);text-transform:uppercase;margin:6px 0 10px}
+.bespoke p{color:var(--green-mid)}
+.bespoke .venue-cta{justify-content:flex-end}
+@media(max-width:900px){.bespoke{grid-template-columns:1fr}.bespoke .venue-cta{justify-content:flex-start}}
+
+/* ---- Dec 2026 v2: pack band, simpler events & catering pages ---- */
+.pack-band{padding:44px 0;color:#fff}
+.pack-band--orange{background:var(--orange)}
+.pack-band--green{background:var(--green)}
+.pack-band-wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:44px;align-items:center}
+.pack-band-cover{width:100%;height:auto;display:block;border-radius:2px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.pack-band .lab{color:#fff;opacity:.85}
+.pack-band h2{color:#fff;font-size:clamp(32px,4vw,54px);line-height:.95;margin:8px 0 10px}
+.pack-band-copy>p{max-width:52ch;font-size:17px}
+.pack-band-form{margin-top:18px;max-width:560px}
+.pack-band-row{display:flex;gap:10px}
+.pack-band-row input{flex:1;min-width:0;padding:14px 16px;font:inherit;font-size:16px;border:2px solid #fff;border-radius:2px;background:#fff;color:var(--green)}
+.pack-band .btn{background:var(--green);color:#fff;border-color:var(--green);white-space:nowrap}
+.pack-band--green .btn{background:var(--orange);border-color:var(--orange)}
+.pack-band .btn:hover{background:#fff;color:var(--green);border-color:#fff}
+.pack-band .enq-msg{color:#fff;margin-top:8px;min-height:0}
+.pack-band .enq-legal,.pack-band .enq-legal a{color:#fff;opacity:.85;font-size:12px;margin-top:8px}
+.pack-band .pack-done{margin-top:18px;padding:0;border:0;background:none;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.pack-band .pack-done[hidden]{display:none}
+.pack-done-line{font-family:var(--display);text-transform:uppercase;font-size:22px;margin:0}
+@media(max-width:800px){.pack-band-wrap{grid-template-columns:1fr;gap:24px}.pack-band-cover{max-width:300px}.pack-band-row{flex-direction:column}}
+.way--lead{background:var(--orange)}
+.way--lead h3,.way--lead p,.way--lead .way-size{color:#fff}
+.way--lead .btn{background:#fff;color:var(--orange);border-color:#fff}
+.gmenus{padding:80px 0}
+.gmenu-list{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--green)}
+.gmenu-list li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:18px 0;border-bottom:1px solid var(--green-lo)}
+.gmenu-list h3{font-size:clamp(22px,2.2vw,28px);text-transform:uppercase;margin:0 0 4px}
+.gmenu-list p{margin:0;color:var(--green-mid);max-width:60ch}
+.gmenu-price{font-family:var(--display);font-weight:700;font-size:clamp(26px,2.6vw,34px);color:var(--orange);white-space:nowrap}
+.gmenu-note{margin:20px 0 24px;font-size:14px;color:var(--green-mid);max-width:90ch}
+.gmenu-note a,.pb-note a{color:var(--orange)}
+.pack-band-row{align-items:stretch}
+.pack-band-row .btn{margin:0}

@@ -21,7 +21,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&family=Julius+Sans+One&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://www.nottopasta.com/catering">
-<link rel="stylesheet" href="style.css?v=20261201">
+<link rel="stylesheet" href="style.css?v=20261223">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -74,119 +74,116 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="wrap">
       <span class="loc-tag loc-tag--togo">Catering &middot; delivered to you</span>
       <h1>One order feeds a <span style="color:var(--green)">whole floor</span>.</h1>
-      <p>Fresh pasta from Michelin-starred chef Phil Howard, for your boardroom lunch, meeting or party. Sharing feasts and trays for six or six hundred, or individually packed pastas and salads so everyone picks their own.</p>
+      <p>Fresh pasta and generous salads from Michelin-starred chef Phil Howard, delivered across London and ready to serve. For 6 or 600.</p>
       <div class="venue-cta">
         <a class="btn btn--white" href="https://order.storekit.com/notto-broadgate-catering/menu" data-storekit="catering" target="_blank" rel="noopener">Order catering online</a>
         <a class="btn btn--ghostW" href="#catering-form">Get a quote</a>
-        <a class="btn btn--ghostW" href="#pack" data-pack-gate>Download our pack</a>
       </div>
     </div>
   </div>
   <div class="media" data-type="image" data-shot="NOTTO catering trays" data-asset="catering"></div>
 </section>
 
-<!-- WHICH PAGE AM I ON -->
-<section class="page-switch page-switch--togo">
-  <div class="wrap page-switch-wrap">
-    <p><strong>We come to you.</strong> Catering is delivered to your office, home or venue across London.</p>
-    <a href="events">Eating with us at Piccadilly or Covent Garden? <span>See groups &amp; events &rarr;</span></a>
+<!-- EVENTS & CATERING PACK -->
+<section class="pack-band pack-band--green" id="pack">
+  <div class="wrap pack-band-wrap">
+    <img class="pack-band-cover" src="media/pack-cover.jpg" alt="The NOTTO events and catering pack" width="702" height="496" loading="lazy">
+    <div class="pack-band-copy">
+      <p class="lab">Free PDF &middot; 11 pages</p>
+      <h2>Get the events &amp; catering pack.</h2>
+      <p>Every menu, price and room in one place: group tables, private hire, catering delivered and bespoke events, for 1 to 600 guests.</p>
+      <form class="enquiry pack-band-form" data-enquiry="catering" novalidate>
+        <input type="hidden" name="enquiry_type" value="Pack download">
+        <input type="hidden" name="message" value="Downloaded the events &amp; catering pack">
+        <input type="hidden" name="name" value="Pack download">
+        <div class="pack-band-row">
+          <input name="email" type="email" required autocomplete="email" placeholder="Your email" aria-label="Your email">
+          <button class="btn" type="submit">Send me the pack</button>
+        </div>
+        <label class="enq-hp" aria-hidden="true">Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+        <p class="enq-msg" role="status" aria-live="polite"></p>
+        <p class="enq-legal">We&rsquo;ll only use your email to follow up on your enquiry. <a href="privacy">Privacy policy</a>.</p>
+      </form>
+      <div class="enq-done pack-done" hidden tabindex="-1">
+        <p class="pack-done-line">Your pack is ready.</p>
+        <a class="btn" href="media/NOTTO-Events-and-Catering.pdf" data-pack download target="_blank" rel="noopener">Download the pack (PDF)</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- TWO WAYS TO ORDER -->
-<section class="order-choice">
+<!-- THREE WAYS -->
+<section class="ways" id="how-to-order">
   <div class="wrap">
-    <p class="lab">Order online</p>
-    <h2 class="section-h2">Two ways to <em>order</em>.</h2>
-    <div class="oc-grid">
-      <a class="oc-card" href="https://order.storekit.com/notto-broadgate/menu" data-storekit="collect" target="_blank" rel="noopener">
-        <span class="oc-tag">Just a few of you</span>
-        <h3>Ordering for a few</h3>
-        <p>Lunch for you or a small team, straight from our Broadgate menu. Collect it or get it delivered in the City.</p>
-        <span class="btn btn--line">Order online &rarr;</span>
-      </a>
-      <a class="oc-card oc-card--crowd" href="https://order.storekit.com/notto-broadgate-catering/menu" data-storekit="catering" target="_blank" rel="noopener">
-        <span class="oc-tag">6 to 600 people</span>
-        <h3>Ordering for 6 to 600</h3>
-        <p>Sharing feasts, trays, and individually packed pasta and salads. Delivered across London, ready to serve.</p>
-        <span class="btn btn--white">Order catering &rarr;</span>
-      </a>
+    <p class="lab">How many are you feeding?</p>
+    <h2 class="section-h2">Three ways to <em>order</em>.</h2>
+    <div class="ways-grid">
+      <div class="way">
+        <p class="way-size">1 to 6 people</p>
+        <h3>Lunch for a few</h3>
+        <p>Individual pastas and salads from our Broadgate menu. Same day, collected or delivered in the City.</p>
+        <a class="btn btn--line" href="https://order.storekit.com/notto-broadgate/menu" data-storekit="collect" target="_blank" rel="noopener">Order online</a>
+      </div>
+      <div class="way way--lead">
+        <p class="way-size">6 to 600 people</p>
+        <h3>Catering, delivered</h3>
+        <p>Feasts and sharing trays at fixed prices, across London. From 1 day&rsquo;s notice, Monday to Friday, 11am to 8pm.</p>
+        <a class="btn" href="https://order.storekit.com/notto-broadgate-catering/menu" data-storekit="catering" target="_blank" rel="noopener">Order catering</a>
+      </div>
+      <div class="way">
+        <p class="way-size">50 or more</p>
+        <h3>Bespoke events</h3>
+        <p>We cook, serve, host and clear down. Buffets, plated dinners, canap&eacute;s and weddings, in London and nationwide.</p>
+        <a class="btn btn--line" href="#catering-form">Get a quote</a>
+      </div>
     </div>
-    <p class="oc-note"><strong>Catering hours</strong> 11am to 8pm, Monday to Friday. Something bespoke, or outside those hours? <a href="#catering-form">Get a quote</a>.</p>
-    <p class="oc-note"><strong>Events and weddings for 50 or more?</strong> Our chefs and front of house team cook, serve and host, in London and nationwide. <a href="#pack" data-pack-gate>See bespoke events in our pack</a>.</p>
+    <p class="ways-note"><strong>Rather come to us?</strong> <a href="events">See groups &amp; events in our restaurants &rarr;</a></p>
   </div>
 </section>
 
-<!-- VOICE STRIP -->
-<section class="voice-strip voice-strip--togo">
-  <div class="wrap"><p>A very good way to make an <em>office happy</em>.</p></div>
+<section class="photo-strip" aria-hidden="true">
+  <img src="media/cat-trays.jpg" alt="" loading="lazy">
+  <img src="media/cat-spread.jpg" alt="" loading="lazy">
+  <img src="media/em-festive-catering.jpg" alt="" loading="lazy">
+  <img src="media/cat-table.jpg" alt="" loading="lazy">
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="venue-details">
-  <div class="wrap venue-details-grid">
-    <div>
-      <span class="card-num">01</span>
-      <h5>Tell us</h5>
-      <p>How many people, where and when. That's the whole brief.</p>
-    </div>
-    <div>
-      <span class="card-num">02</span>
-      <h5>We make it</h5>
-      <p>Fresh pasta, salads, focaccia and dips, all made in our own kitchen, in quantities that make sense.</p>
-    </div>
-    <div>
-      <span class="card-num">03</span>
-      <h5>We bring it</h5>
-      <p>Delivered across London and ready to serve, with plates, cutlery and every dish labelled for allergens.</p>
-    </div>
-  </div>
-</section>
-
-<!-- WHAT WE CAN BRING -->
-<section class="cat-formats">
+<!-- THE CATERING MENU -->
+<section class="pbmenu" id="catering-menu">
   <div class="wrap">
-    <p class="lab">The catering menu</p>
-    <h2 class="section-h2">Serious food, <em>made for a crowd</em>.</h2>
-    <div class="cat-formats-grid">
-      <div class="cat-format">
-        <h3>Feasts</h3>
-        <p class="cat-format-for">For 6, 10 or 12</p>
-        <p>Built for sharing, from boardroom lunches to parties. The Fast Feast for 6, The NOTTO Classic for 10 with no decisions needed, or go all out with Build Your Own for 12.</p>
+    <div class="menu-top">
+      <div>
+        <p class="lab">The catering menu</p>
+        <h2>Serious food, <em>made for a crowd</em>.</h2>
+        <p class="menu-intro">Every dish labelled for allergens. Vegan and halal catered for.</p>
       </div>
-      <div class="cat-format">
-        <h3>Sharing trays</h3>
-        <p class="cat-format-for">Each tray feeds 5</p>
-        <p>Our NOTTO favourites by the tray. Pasta, salads and our famous focaccia with dips, so you can build exactly the spread you need.</p>
-      </div>
-      <div class="cat-format">
-        <h3>Pasta</h3>
-        <p class="cat-format-for">Packed one each</p>
-        <p>Our full pasta menu, packed individually. Perfect for teams who&rsquo;d rather pick their own, or for topping up a feast.</p>
-      </div>
-      <div class="cat-format">
-        <h3>Salads</h3>
-        <p class="cat-format-for">Packed one each</p>
-        <p>Proper main salads, packed individually. Add extra protein on the side, or a Small for something lighter.</p>
+      <div class="venue-cta">
+        <a class="btn" href="https://order.storekit.com/notto-broadgate-catering/menu" data-storekit="catering" target="_blank" rel="noopener">Order catering online</a>
       </div>
     </div>
-    <p class="cat-formats-note">Feeding more than a feast? Mix and match, or <a href="#catering-form">tell us your numbers</a> and we&rsquo;ll build it for you.</p>
-  </div>
-</section>
-
-<!-- WHY NOTTO -->
-<section class="venue-offer">
-  <div class="wrap">
-    <p class="lab">Why cater with NOTTO</p>
-    <h2 class="section-h2">Proper food. <em>Minus the fuss</em>.</h2>
-    <div class="offer-grid">
-      <div class="offer"><div class="media" data-type="image" data-shot="Pasta trays for catering" data-asset="catPasta"></div><h4>Fresh pasta, at scale</h4><p>The same fresh pasta from Phil Howard&rsquo;s kitchen, made for a table, a team or a whole office.</p></div>
-      <div class="offer"><div class="media" data-type="image" data-shot="Burrata & focaccia platter" data-asset="catBurrata"></div><h4>More than pasta</h4><p>Generous salads, burrata, the Instagram-famous focaccia and something good for afterwards.</p></div>
-      <div class="offer"><div class="media" data-type="image" data-shot="Delivery to office reception" data-asset="catDelivery"></div><h4>Delivered, ready to serve</h4><p>Across London, on your schedule, with plates, cutlery and every dish labelled for allergens.</p></div>
-    </div>
-    <div class="venue-cta" style="margin-top:36px">
-      <a class="btn" href="https://order.storekit.com/notto-broadgate-catering/menu" data-storekit="catering" target="_blank" rel="noopener">Order catering online</a>
-      <a class="btn btn--line" href="#catering-form">Get a quote</a>
+    <div class="pb-grid">
+      <div class="pb-col">
+        <h3 class="pb-head">Feasts <span class="pb-sub">priced per feast</span></h3>
+        <ul class="pb-list">
+          <li><span><strong>Build Your Feast</strong>, serves 12. Four pastas of your choice, a sharing salad, an antipasti platter, focaccia and dips <em>&pound;25pp</em></span><span class="pb-price">300</span></li>
+          <li><span><strong>NOTTO Classic</strong>, serves 10. Two pastas, a sharing Caesar salad, focaccia and dips <em>&pound;22pp</em></span><span class="pb-price">220</span></li>
+          <li><span><strong>Fast Feast</strong>, serves 6. A pasta or salad each (choose two dishes), focaccia and Small salads <em>&pound;18pp</em></span><span class="pb-price">108</span></li>
+          <li><span><strong>NOTTO Veggie Classic</strong>, serves 10. Two vegetarian pastas, a sharing salad, focaccia and dips <em>&pound;22pp</em></span><span class="pb-price">220</span></li>
+        </ul>
+      </div>
+      <div class="pb-col">
+        <h3 class="pb-head">Sharing trays <span class="pb-sub">each serves 5</span></h3>
+        <ul class="pb-list">
+          <li><span><strong>Pasta tray</strong></span><span class="pb-price">62</span></li>
+          <li><span><strong>Salad tray</strong></span><span class="pb-price">65</span></li>
+          <li><span><strong>Focaccia with four dips</strong></span><span class="pb-price">25</span></li>
+        </ul>
+        <h3 class="pb-head">One each <span class="pb-sub">packed individually</span></h3>
+        <ul class="pb-list">
+          <li><span><strong>Pastas and main salads</strong></span><span class="pb-price">13.50&ndash;16.95</span></li>
+        </ul>
+        <p class="pb-note">Bespoke events from &pound;26pp for 50 to 99 guests, &pound;22pp for 100 or more. Sample menus are in the <a href="#pack">events &amp; catering pack</a>.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -224,17 +221,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- BEYOND THE TABLE -->
-<section class="venue-intro">
-  <div class="wrap">
-    <p class="lab lab--green">Wherever you are</p>
-    <h2>Big or small, we&rsquo;ll <em>bring it</em>.</h2>
-    <p>Office lunches, boardroom spreads, team celebrations, launches and the office Christmas party. Delivered to your office or wherever you&rsquo;re gathering in London. Corporate accounts available.</p>
-    <p style="margin-top:24px"><a class="btn" href="#catering-form">Tell us what you need</a></p>
-    <p class="page-switch-note">Rather come to us? Book a table for 6 or more, or hire a restaurant. <a href="events">See groups &amp; events &rarr;</a></p>
-  </div>
-</section>
-
 <!-- NEWSLETTER -->
 <section class="signup">
   <div class="wrap">
@@ -256,7 +242,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </main>
 
+
 <div id="site-footer"></div>
-<script src="site.js?v=20261130"></script>
+<script src="site.js?v=20261223"></script>
 </body>
 </html>
